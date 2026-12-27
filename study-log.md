@@ -17,11 +17,12 @@
 
 | 개념 | 12/26 기준 시험 | 1/16 재시험 |
 | --- | --- | --- |
-| `&&`와 숫자 0 | | |
-| `onClick={add}`와 `onClick={add()}` | | |
-| 글자 `[0]`과 `split` | | |
-| localStorage와 JSON | | |
-| SQL 쉼표, JOIN, commit | | |
+| `&&`와 숫자 0 | 맞음 | |
+| `onClick={add}`와 `onClick={add()}` | 맞음 | |
+| 글자 `[0]`과 `split` | 반만 맞음(`[0]`은 맞고, 꺼내기는 파이썬 `[0:2]`로 씀) | |
+| localStorage와 JSON | 틀림 | |
+| SQL 쉼표, JOIN, commit | 쉼표 맞음(JOIN, commit은 안 풀어 봄) | |
+| **합계** | **3.5 / 5** | |
 
 ## 퀴즈 기록
 
