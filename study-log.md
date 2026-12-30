@@ -34,6 +34,7 @@
 
 | 날짜 | 문제 1 (최근 수업) | 문제 2 (앞 수업 5개) | 문제 3 (더 오래된 수업) | 맞힌 칸 | 틀린 개념 |
 | --- | --- | --- | --- | --- | --- |
+| 12/30 (Day 39) | Git 브랜치 | React Props, useState | localStorage, JSON | 힌트 없이 5/12, 힌트 후 11/12 | `switch -c`, `feature/` 이름, `commit -m` 순서, `onClick={addOne}`, `const [ ]`, `push`, `JSON.stringify` |
 
 ## 하루 시간표 (평일 3시간)
 
